@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://natgoodgod.com.br/sitemap.xml
